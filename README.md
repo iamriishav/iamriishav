@@ -15,16 +15,17 @@ console.log(data)
 {
     name: 'Rishav Kumar Rajak',
     username: 'iamriishav',
-    age: 23,
+    age: 25,
     launguages: [
         'Hindi',
         'English'
     ],
     hobby: [
-        'Software Development'
+        'Software Development Engineer in Test'
     ],
     goal: 'Software Engineer',
     experience: {
+        'Persistent Systems': 'Lead Software Engineer',
         'Persistent Systems': 'Senior Software Engineer',
         'Cisco': 'Software Engineer Trainee'
     }
